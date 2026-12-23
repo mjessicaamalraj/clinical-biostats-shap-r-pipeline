@@ -1,4 +1,4 @@
-Clinical Biostatistics & Explainable ML Pipeline (Python + R + DuckDB + SHAP)
+#Clinical Biostatistics & Explainable ML Pipeline (Python + R + DuckDB + SHAP)
 
 End-to-end biostatistics, explainable cheminformatics, and in-memory analytical SQL workflow demonstrating four core R&D methodologies:
 
