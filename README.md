@@ -2,7 +2,6 @@ Clinical Biostatistics & Explainable ML Pipeline (Python + R + DuckDB + SHAP)
 
 End-to-end biostatistics, explainable cheminformatics, and in-memory analytical SQL workflow demonstrating four core R&D methodologies:
 
-#	Skill	Tooling	Dataset	Key Outputs
 1
 	Survival Analysis	lifelines (Kaplan-Meier, Log-Rank, Cox Proportional Hazards)	Seeded 500-patient synthetic oncology cohort (known ground-truth HRs)	km_by_stage.png, km_by_arm.png, cox_forest_plot.png
 
@@ -16,5 +15,3 @@ End-to-end biostatistics, explainable cheminformatics, and in-memory analytical 
 	R Biostatistics Cross-Check	R (survival, survminer)	Same cohort CSV	survival_analysis.R
 
 Methodology & Data Transparency: Section 1 generates a seeded, reproducible 500-patient oncology survival cohort with known ground-truth hazard ratios (HR) to verify statistical recovery (Kaplan-Meier log-rank tests and multivariable CoxPH confidence intervals), while Section 2 evaluates real molecular structures from MoleculeNet BBBP.
-
-Clinical Biostatistics & Explainable ML Pipeline (Python + R + DuckDB + SHAP)Export to Sheets
